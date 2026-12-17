@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="Особиста сторінка Сергійовича: технології, мотоцикли, музика та творчість.">
+<title>SERHIYOVYCH — Personal Website</title>
+<style>
+:root{--bg:#090909;--panel:#151515;--text:#f7f7f7;--muted:#a5a5a5;--line:#303030;--red:#ed2635;--max:1080px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}.top{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:2px}.mark{width:42px;height:42px;display:grid;place-items:center;background:var(--red);border-radius:9px;font-size:20px}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:2px;font-weight:500}.theme,.nav a,.btn{border:1px solid var(--line);border-radius:7px;padding:10px 14px;background:transparent;color:var(--text);font-size:12px}.nav{display:flex;gap:7px;overflow:auto;padding:14px 0;border-bottom:1px solid var(--line)}.nav a.active,.btn.primary{background:var(--red);border-color:var(--red);color:#fff}.hero{padding:80px 0 55px}.eyebrow{font-size:11px;letter-spacing:3px;color:var(--red);font-weight:800}.hero h1{font-size:clamp(42px,9vw,92px);line-height:1;letter-spacing:-5px;margin:15px 0}.red{color:var(--red)}.lead{font-size:clamp(17px,2.5vw,23px);font-weight:700}.muted{color:var(--muted)}.intro{max-width:650px;font-size:15px}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}.stats,.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:30px 0 55px}.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}.num{font-size:28px;color:var(--red);font-weight:900}.card h3{margin:6px 0;font-size:15px}.card p{font-size:13px;color:var(--muted);margin:5px 0 0}.section{padding:40px 0;scroll-margin-top:20px}.section h2{font-size:clamp(29px,5vw,43px);line-height:1.1;margin:8px 0 24px;letter-spacing:-1.5px}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}.tag{border:1px solid var(--line);border-radius:30px;padding:4px 10px;color:var(--muted);font-size:11px}.socials{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.social{display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid var(--line);padding:17px;border-radius:10px;transition:.2s}.social:hover{border-color:var(--red);transform:translateY(-3px)}.social b{display:block;font-size:14px}.social small{color:var(--muted)}.social strong{margin-left:auto;color:var(--red)}footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+body.light{--bg:#f3f3f3;--panel:#fff;--text:#171717;--muted:#626262;--line:#d8d8d8}
+@media(max-width:650px){.wrap{width:min(100% - 28px,var(--max))}.hero{padding:55px 0 35px}.hero h1{letter-spacing:-3px}.stats,.cards,.socials{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}.nav a{padding:9px 11px;white-space:nowrap}.section{padding:30px 0}.stats{margin-bottom:35px}}
+@media(max-width:390px){.stats,.cards,.socials{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="wrap top">
+ <a class="brand" href="#home"><span class="mark">S.</span><span>SERHIYOVYCH<small>PERSONAL WEBSITE</small></span></a>
+ <button class="theme" id="theme" type="button">◐ Світла тема</button>
+</header>
+<nav class="wrap nav" aria-label="Основна навігація">
+ <a class="active" href="#home">Головна</a><a href="#about">Про мене</a><a href="#interests">Захоплення</a><a href="#skills">Навички</a><a href="#social">Соцмережі</a>
+</nav>
+<main class="wrap">
+<section class="hero" id="home">
+ <div class="eyebrow">UKRAINE · PERSONAL PROFILE</div>
+ <h1>SERHIYOVYCH<span class="red">.</span></h1>
+ <div class="lead">Технології. Мотоцикли. Музика.</div>
+ <p class="intro muted">Практична людина з технічним мисленням, любов'ю до нових технологій і бажанням постійно розвиватися. Ціную свободу, справжні речі та власний стиль.</p>
+ <div class="actions"><a class="btn primary" href="#about">ПРО МЕНЕ ↗</a><a class="btn" href="#social">МОЇ СОЦМЕРЕЖІ</a></div>
+ <div class="stats">
+  <article class="card"><div class="num">01</div><h3>TECH</h3><p>Технології та IT</p></article>
+  <article class="card"><div class="num">02</div><h3>MOTO</h3><p>Мотоцикли та подорожі</p></article>
+  <article class="card"><div class="num">03</div><h3>MUSIC</h3><p>Електронна музика</p></article>
+ </div>
+</section>
+<section class="section" id="about">
+ <div class="eyebrow">01 / ABOUT</div><h2>Про мене<span class="red">.</span></h2>
+ <p class="muted">Маю технічну освіту та досвід роботи у сфері логістики, обслуговування клієнтів і керування відділенням. Люблю розбиратися в нових речах, знаходити рішення та освоювати технології.</p>
+ <div class="two">
+  <article class="card"><h3>Досвід роботи</h3><p>Нова пошта — оператор та керівник відділення (2022–2026)<br>Delivery — досвід у сфері доставки<br>Виробництво — оператор конвеєра<br>Технічна спеціальність — електромонтер пристроїв СЦБ</p></article>
+  <article class="card"><h3>Мій принцип</h3><p>Не обов'язково знати все. Важливо вміти розібратися.</p></article>
+ </div>
+</section>
+<section class="section" id="interests">
+ <div class="eyebrow">02 / INTERESTS</div><h2>Мої захоплення<span class="red">.</span></h2>
+ <div class="cards">
+  <article class="card"><div class="num">MOTO / 01</div><h3>Мотосвіт</h3><p>Мій Lifan KPS-200. Мотоцикли, маршрути, техніка та свобода руху.</p><div class="tags"><span class="tag">Lifan KPS-200</span><span class="tag">MotoRPG</span></div></article>
+  <article class="card"><div class="num">MUSIC / 02</div><h3>Електронна музика</h3><p>Синтезатори, електронні жанри, бас та музичні експерименти.</p><div class="tags"><span class="tag">Electronic</span><span class="tag">DJ</span></div></article>
+  <article class="card"><div class="num">TECH / 03</div><h3>Технології</h3><p>Комп'ютери, Android, Linux, прошивки та розробка застосунків.</p><div class="tags"><span class="tag">Android</span><span class="tag">Linux</span></div></article>
+ </div>
+</section>
+<section class="section" id="skills">
+ <div class="eyebrow">03 / SKILLS</div><h2>Мої навички<span class="red">.</span></h2>
+ <div class="two">
+  <article class="card"><h3>Комп'ютери та ОС</h3><p>Встановлення Windows, налаштування ПК, Rufus, знайомство з Linux.</p></article>
+  <article class="card"><h3>Мобільні пристрої</h3><p>Прошивання смартфонів, налаштування Android, пошук технічних рішень.</p></article>
+  <article class="card"><h3>Розробка</h3><p>Робота над концепцією Android-застосунку з Kotlin та Android Studio за допомогою AI.</p></article>
+  <article class="card"><h3>Організація роботи</h3><p>Логістика, клієнтський сервіс, організація процесів та управління відділенням.</p></article>
+ </div>
+ <div class="tags"><span class="tag">Українська — вільно</span><span class="tag">Англійська — розмовна</span><span class="tag">Російська — вільно</span></div>
+</section>
+<section class="section" id="social">
+ <div class="eyebrow">04 / SOCIAL MEDIA</div><h2>Знайди мене<span class="red">.</span></h2>
+ <p class="muted">Мої сторінки та особисті профілі в соціальних мережах.</p>
+ <div class="socials">
+  <a class="social" href="https://www.instagram.com/artem_berkuta/" target="_blank" rel="noopener noreferrer"><span class="mark">IG</span><span><b>Instagram</b><small>@artem_berkuta</small></span><strong>↗</strong></a>
+  <a class="social" href="https://www.tiktok.com/@artyom_berkuta?lang=uk-UA" target="_blank" rel="noopener noreferrer"><span class="mark">TK</span><span><b>TikTok</b><small>@artyom_berkuta</small></span><strong>↗</strong></a>
+  <a class="social" href="https://t.me/RTMoff" target="_blank" rel="noopener noreferrer"><span class="mark">TG</span><span><b>Telegram</b><small>@RTMoff</small></span><strong>↗</strong></a>
+ </div>
+</section>
+</main>
+<footer class="wrap"><b>SERHIYOVYCH<span class="red">.</span></b><span>MY LIFE. MY RULES. · © <span id="year"></span></span></footer>
+<script>
+const themeButton=document.getElementById('theme');
+themeButton.addEventListener('click',()=>{document.body.classList.toggle('light');themeButton.textContent=document.body.classList.contains('light')?'● Темна тема':'◐ Світла тема'});
+const links=[...document.querySelectorAll('.nav a')];
+const sections=[...document.querySelectorAll('main section')];
+const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(link=>link.classList.toggle('active',link.hash==='#'+entry.target.id))}})},{rootMargin:'-25% 0px -65% 0px'});
+sections.forEach(section=>observer.observe(section));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
