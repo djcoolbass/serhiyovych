@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="uk" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#090909">
+<title>SERHIYOVYCH — особистий сайт</title>
+<meta name="description" content="SERHIYOVYCH — музика, свобода, мотоцикли, технології та власний погляд на світ.">
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+:root{--red:#ff2525;--bg:#080808;--text:#f4f4f4;--muted:#a6a6a6;--lead:#c4c4c4;--line:#ffffff18;--line2:#ffffff20;--hdr:rgba(7,7,7,.82);--nav:#ddd;--btn-line:#555;--btn-text:#fff;--card:linear-gradient(145deg,#171717,#0d0d0d);--tag:#111;--tag-text:#ddd;--sub:#777;--foot:#888;--glow1:#300707;--glow2:#1b0505;--shadow:0 24px 80px #000,0 0 55px #c10d0d28;--cardsh:0 12px 30px -16px #000,0 0 0 4px #ffffff05;--tagsh:none;--btnbg:transparent;color-scheme:dark}
+[data-theme=light]{--red:#d91b1b;--bg:#ece3de;--text:#1d1311;--muted:#5d4a45;--lead:#463632;--line:#7a2a2220;--line2:#b4443a33;--hdr:rgba(236,227,222,.88);--nav:#3a2b28;--btn-line:#c9a39b;--btn-text:#1d1311;--card:linear-gradient(145deg,#f7efeb,#e8dbd5);--tag:#f4ebe6;--tag-text:#3a2b28;--sub:#7a6560;--foot:#7a6560;--glow1:#f5bdb3;--glow2:#f2cdc5;--shadow:0 24px 60px #5a231c40,0 0 40px #d91b1b22;--cardsh:0 1px 0 #ffffffb0 inset,0 14px 30px -14px #7a2a2260,0 0 0 4px #d91b1b0f;--tagsh:0 5px 12px -6px #7a2a2266;--btnbg:#f4ebe6;color-scheme:light}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:radial-gradient(ellipse at 80% 15%,var(--glow1) 0,transparent 34%),radial-gradient(ellipse at 10% 65%,var(--glow2) 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.6 Inter,Arial,sans-serif;overflow-x:hidden;transition:background-color .3s,color .3s}
+header{position:sticky;top:0;z-index:20;background:var(--hdr);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{max-width:1120px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.logo{font-weight:900;letter-spacing:2px;color:var(--text);text-decoration:none}.logo span{color:var(--red)}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:var(--nav);text-decoration:none;font-size:14px}nav a:hover{color:var(--red)}
+.ib{width:38px;height:38px;border-radius:50%;border:1px solid var(--btn-line);background:var(--btnbg);color:var(--text);display:inline-grid;place-items:center;cursor:pointer}
+main{max-width:1120px;margin:auto;padding:40px 22px 80px}
+.hero{padding:36px 0}
+.eyebrow{color:var(--red);font-size:12px;font-weight:800;letter-spacing:3px;text-transform:uppercase}
+h1{font-size:clamp(42px,7vw,76px);line-height:1;margin:14px 0}h1 span{color:var(--red)}
+.lead{max-width:600px;color:var(--lead);font-size:18px}
+.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-block;padding:11px 18px;border:1px solid var(--btn-line);border-radius:999px;background:var(--btnbg);color:var(--btn-text);text-decoration:none;font-weight:700;font-size:14px;cursor:pointer}
+.btn.primary{background:linear-gradient(120deg,#f22,#8f0808);border-color:transparent;color:#fff}
+section{padding:48px 0;border-top:1px solid var(--line)}
+.dj{display:grid;grid-template-columns:1fr 150px 1fr;gap:16px;align-items:start}
+.deck,.mixer{padding:16px;border:1px solid var(--line2);border-radius:20px;background:var(--card);box-shadow:var(--cardsh)}
+.dk-top{display:flex;justify-content:space-between;font-size:12px;font-weight:800;letter-spacing:1px;margin-bottom:12px}.dk-top span{color:var(--red)}
+.dk-btns{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.mixer{display:flex;flex-direction:column;gap:14px;align-items:center;font-size:12px;font-weight:800}
+.mixer input{width:100%;accent-color:var(--red)}
+@media(max-width:760px){.dj{grid-template-columns:1fr}}
+
+/* DJ пульт: стани кнопок (вимкнена = чорна, увімкнена = червона, вибір на телефоні = білий контур) */
+#djStage button{background:#090909;color:#e4e4e4;border:1px solid #2b2b2b;box-shadow:none;padding:9px 14px;border-radius:999px;font:700 13px Inter,Arial,sans-serif;cursor:pointer;transition:background .14s ease,border-color .14s ease,color .14s ease,box-shadow .14s ease,outline-color .14s ease}
+#djStage button.on,#djStage button.active,#djStage button.is-on,#djStage button[aria-pressed="true"]{background:linear-gradient(135deg,#ff2a2a,#960707);border-color:#ff5252;color:#fff;box-shadow:0 0 16px rgba(255,37,37,.55)}
+#djStage button.dj-picked,#djStage button:focus-visible{outline:2px solid #fff;outline-offset:2px;box-shadow:0 0 0 2px #090909,0 0 0 4px #fff}
+#djStage button.on.dj-picked,#djStage button.active.dj-picked,#djStage button.is-on.dj-picked,#djStage button[aria-pressed="true"].dj-picked{background:linear-gradient(135deg,#ff2a2a,#960707);border-color:#ff5252;color:#fff;outline:2px solid #fff;outline-offset:2px;box-shadow:0 0 16px rgba(255,37,37,.65),0 0 0 2px #090909,0 0 0 4px #fff}
+@media (hover:none),(pointer:coarse),(max-width:900px){
+  #djStage button:hover,#djStage .dk-btns button:hover,#djStage .mixer button:hover{background:#090909;border-color:#2b2b2b;color:#e4e4e4;box-shadow:none;filter:none}
+  #djStage button.on:hover,#djStage button.active:hover,#djStage button.is-on:hover,#djStage button[aria-pressed="true"]:hover{background:linear-gradient(135deg,#ff2a2a,#960707);border-color:#ff5252;color:#fff;box-shadow:0 0 16px rgba(255,37,37,.55)}
+  #djStage button.dj-picked,#djStage button.dj-picked:hover{outline:2px solid #fff;outline-offset:2px;box-shadow:0 0 0 2px #090909,0 0 0 4px #fff}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="logo" href="#top">SERHIYOVYCH<span>.</span></a>
+    <nav>
+      <a href="#about">Про мене</a>
+      <a href="#dj">DJ-пульт</a>
+    </nav>
+    <button class="ib" id="themeBtn" type="button" aria-label="Змінити тему">◐</button>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="eyebrow">01 / Особистий простір</div>
+    <h1>Сергійович<span>.</span></h1>
+    <p class="lead">Музика, свобода, мотоцикли, технології та власний погляд на світ.</p>
+    <div class="links">
+      <a class="btn primary" href="#dj">Відкрити DJ-пульт</a>
+    </div>
+  </section>
+  <section id="about">
+    <div class="eyebrow">02 / Контекст</div>
+    <p class="lead">Цей файл зібраний як робоча основа з оновленою логікою кнопок DJ-пульта (у вхідному HTML частина вбудованого base64-скрімера та нижніх секцій була обрізана в контексті).</p>
+  </section>
+  <section id="dj">
+    <div class="eyebrow">03 / Пульт</div>
+    <div id="djStage">
+      <div class="dj">
+        <div class="deck">
+          <div class="dk-top">DECK A <span>128 BPM</span></div>
+          <div class="dk-btns">
+            <button type="button" data-toggle aria-pressed="false">PLAY</button>
+            <button type="button" data-toggle aria-pressed="false">CUE</button>
+            <button type="button" data-toggle aria-pressed="false">SYNC</button>
+          </div>
+        </div>
+        <div class="mixer">
+          <span>CROSSFADER</span>
+          <input type="range" min="0" max="100" value="50" aria-label="Кросфейдер">
+          <button type="button" data-toggle aria-pressed="false">FILTER</button>
+        </div>
+        <div class="deck">
+          <div class="dk-top">DECK B <span>132 BPM</span></div>
+          <div class="dk-btns">
+            <button type="button" data-toggle aria-pressed="false">PLAY</button>
+            <button type="button" data-toggle aria-pressed="false">CUE</button>
+            <button type="button" data-toggle aria-pressed="false">SYNC</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<script>
+(function(){
+  const themeBtn = document.getElementById('themeBtn');
+  themeBtn?.addEventListener('click', () => {
+    const next = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+
+  const stage = document.getElementById('djStage');
+  if (!stage) return;
+
+  let pickedBtn = null;
+  function clearPicked(except) {
+    stage.querySelectorAll('button.dj-picked').forEach(b => {
+      if (b !== except) b.classList.remove('dj-picked');
+    });
+  }
+
+  stage.addEventListener('pointerdown', (e) => {
+    const btn = e.target.closest('button');
+    if (!btn || !stage.contains(btn)) return;
+    pickedBtn = btn;
+    clearPicked(btn);
+    btn.classList.add('dj-picked');
+  }, { passive: true });
+
+  stage.addEventListener('click', (e) => {
+    const btn = e.target.closest('button');
+    if (!btn || !stage.contains(btn)) return;
+    if (btn.hasAttribute('data-toggle')) {
+      const next = btn.getAttribute('aria-pressed') !== 'true';
+      btn.setAttribute('aria-pressed', next ? 'true' : 'false');
+      btn.classList.toggle('on', next);
+    }
+    pickedBtn = btn;
+    clearPicked(btn);
+    btn.classList.add('dj-picked');
+  });
+
+  document.addEventListener('pointerdown', (e) => {
+    if (pickedBtn && !stage.contains(e.target)) {
+      pickedBtn.classList.remove('dj-picked');
+      pickedBtn = null;
+    }
+  }, { passive: true });
+})();
+</script>
+</body>
+</html>
